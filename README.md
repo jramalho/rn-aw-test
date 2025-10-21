@@ -52,6 +52,7 @@ A modern React Native project showcasing the **New Architecture** (Fabric + Turb
 - **Offline Support**: See [docs/OFFLINE_SUPPORT.md](./docs/OFFLINE_SUPPORT.md) for offline-first architecture
 - **App Store Deployment**: See [docs/APP_STORE_DEPLOYMENT.md](./docs/APP_STORE_DEPLOYMENT.md) for deployment guide
 - **Tournament System**: See [docs/TOURNAMENT_SYSTEM.md](./docs/TOURNAMENT_SYSTEM.md) for bracket tournaments with AI opponents
+- **Advanced Pokemon Features**: See [docs/ADVANCED_POKEMON_FEATURES.md](./docs/ADVANCED_POKEMON_FEATURES.md) for evolution chains and comparison tool
 - **Custom TurboModule**: Read [docs/CUSTOM_TURBOMODULE.md](./docs/CUSTOM_TURBOMODULE.md) for native module development
 - **Biometric Authentication**: Read [docs/BIOMETRIC_AUTHENTICATION.md](./docs/BIOMETRIC_AUTHENTICATION.md) for Face ID, Touch ID, and Fingerprint auth
 - **Examples**: Multiple demo screens and components included
@@ -86,6 +87,8 @@ A complete **Pokemon application** showcasing real-world usage patterns:
 - **📋 Pokemon List** - Paginated list with infinite scroll and filtering
 - **🏷️ Type Filtering** - Filter Pokemon by types (Fire, Water, Grass, etc.)
 - **📱 Pokemon Details** - Complete Pokemon information with stats, abilities, and moves
+- **🧬 Evolution Chains** - Visual evolution path with trigger conditions
+- **⚖️ Pokemon Comparison** - Side-by-side comparison of stats and attributes
 - **❤️ Favorites System** - Save favorite Pokemon with persistent storage
 - **👥 Team Builder** - Build and save teams of Pokemon for battles
 - **⚔️ Battle System** - Turn-based battles against AI opponents with moves and type effectiveness

@@ -8,6 +8,7 @@ import ProfileScreen from '../screens/ProfileScreen';
 import SettingsScreen from '../screens/SettingsScreen';
 import PokemonListScreen from '../screens/PokemonListScreen';
 import PokemonDetailScreen from '../screens/PokemonDetailScreen';
+import PokemonComparisonScreen from '../screens/PokemonComparisonScreen';
 import PerformanceDashboardScreen from '../screens/PerformanceDashboardScreen';
 import DeviceInfoScreen from '../screens/DeviceInfoScreen';
 import TeamBuilderScreen from '../screens/TeamBuilderScreen';
@@ -234,6 +235,14 @@ export const AppNavigator: React.FC = () => {
           <Stack.Screen
             name="PokemonDetail"
             component={PokemonDetailScreen}
+            options={{
+              headerShown: false,
+              presentation: 'card',
+            }}
+          />
+          <Stack.Screen
+            name="PokemonComparison"
+            component={PokemonComparisonScreen}
             options={{
               headerShown: false,
               presentation: 'card',

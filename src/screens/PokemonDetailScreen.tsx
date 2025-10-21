@@ -13,7 +13,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { RouteProp, useNavigation, useRoute } from '@react-navigation/native';
 import { usePokemonStore } from '../store/pokemonStore';
-import { Button } from '../components';
+import { Button, EvolutionChain } from '../components';
 import { RootStackParamList, Pokemon } from '../types';
 import { pokemonApi } from '../utils/pokemonApi';
 
@@ -33,6 +33,7 @@ const PokemonDetailScreen: React.FC = () => {
     toggleFavorite,
     loadPokemonDetail,
     currentSpecies,
+    currentEvolutionChain,
     isLoadingDetail,
     detailError,
     clearDetailError,
@@ -293,6 +294,21 @@ const PokemonDetailScreen: React.FC = () => {
     );
   };
 
+  const renderEvolutionChain = () => {
+    // Only show evolution section if we have species data loaded
+    if (!species) return null;
+
+    return (
+      <View style={styles.section}>
+        <Text style={[styles.sectionTitle, textStyle]}>Evolution Chain</Text>
+        <EvolutionChain 
+          evolutionChain={currentEvolutionChain} 
+          loading={isLoadingDetail}
+        />
+      </View>
+    );
+  };
+
   return (
     <View style={[styles.container, backgroundStyle]}>
       {/* Header */}
@@ -420,6 +436,9 @@ const PokemonDetailScreen: React.FC = () => {
 
         {/* Description */}
         {renderDescription()}
+
+        {/* Evolution Chain */}
+        {renderEvolutionChain()}
 
         {/* Stats */}
         {renderStats()}

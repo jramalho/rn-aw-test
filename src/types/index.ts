@@ -6,6 +6,7 @@ export type RootStackParamList = {
   Settings: undefined;
   PokemonList: undefined;
   PokemonDetail: { pokemon: Pokemon };
+  PokemonComparison: undefined;
   TeamBuilder: undefined;
   OpponentSelection: { teamId: string };
   Battle: { teamId: string; opponentTrainer?: OpponentTrainer };

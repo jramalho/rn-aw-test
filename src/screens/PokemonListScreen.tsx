@@ -7,6 +7,7 @@ import {
   useColorScheme,
   RefreshControl,
   ActivityIndicator,
+  Pressable,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import {
@@ -14,6 +15,7 @@ import {
   SearchBar,
   TypeFilter,
   SearchSuggestions,
+  IconButton,
 } from '../components';
 import { usePokemonStore } from '../store/pokemonStore';
 import { Pokemon } from '../types';
@@ -192,10 +194,18 @@ const PokemonListScreen: React.FC = () => {
     >
       {/* Header */}
       <View style={styles.header}>
-        <Text style={[styles.title, textStyle]}>PokéDex</Text>
-        <Text style={[styles.subtitle, textStyle]}>
-          Discover amazing Pokémon
-        </Text>
+        <View style={styles.headerText}>
+          <Text style={[styles.title, textStyle]}>PokéDex</Text>
+          <Text style={[styles.subtitle, textStyle]}>
+            Discover amazing Pokémon
+          </Text>
+        </View>
+        <Pressable
+          style={[styles.compareButton, { backgroundColor: isDarkMode ? '#2a2a2a' : '#f8f9fa' }]}
+          onPress={() => (navigation as any).navigate('PokemonComparison')}
+        >
+          <Text style={styles.compareButtonText}>⚖️</Text>
+        </Pressable>
       </View>
 
       {/* Search Bar */}
@@ -271,9 +281,30 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   header: {
+    flexDirection: 'row',
     alignItems: 'center',
+    justifyContent: 'space-between',
     paddingHorizontal: 16,
     paddingBottom: 8,
+  },
+  headerText: {
+    flex: 1,
+    alignItems: 'center',
+  },
+  compareButton: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    justifyContent: 'center',
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 3,
+  },
+  compareButtonText: {
+    fontSize: 20,
   },
   title: {
     fontSize: 28,

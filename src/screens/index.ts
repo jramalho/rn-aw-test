@@ -12,3 +12,4 @@ export { NotificationDemoScreen } from './NotificationDemoScreen';
 export { default as TournamentLobbyScreen } from './TournamentLobbyScreen';
 export { default as TournamentBracketScreen } from './TournamentBracketScreen';
 export { default as TournamentBattleScreen } from './TournamentBattleScreen';
+export { default as LanguageSelectorScreen } from './LanguageSelectorScreen';

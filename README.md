@@ -54,6 +54,7 @@ A modern React Native project showcasing the **New Architecture** (Fabric + Turb
 - **Tournament System**: See [docs/TOURNAMENT_SYSTEM.md](./docs/TOURNAMENT_SYSTEM.md) for bracket tournaments with AI opponents
 - **Custom TurboModule**: Read [docs/CUSTOM_TURBOMODULE.md](./docs/CUSTOM_TURBOMODULE.md) for native module development
 - **Biometric Authentication**: Read [docs/BIOMETRIC_AUTHENTICATION.md](./docs/BIOMETRIC_AUTHENTICATION.md) for Face ID, Touch ID, and Fingerprint auth
+- **Internationalization**: See [docs/INTERNATIONALIZATION.md](./docs/INTERNATIONALIZATION.md) for multi-language support (English, Portuguese, Spanish)
 - **Examples**: Multiple demo screens and components included
 - **Testing**: Full test suite with 80%+ unit test coverage and comprehensive E2E tests
 - **CI/CD**: Automated builds and quality checks

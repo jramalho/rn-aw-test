@@ -21,6 +21,7 @@ export type RootStackParamList = {
   TournamentBracket: { tournamentId: string };
   TournamentBattle: { tournamentId: string; matchId: string };
   AnimationsDemo: undefined;
+  LanguageSelector: undefined;
 };
 
 // Pokemon API Types

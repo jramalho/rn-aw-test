@@ -22,6 +22,7 @@ import TournamentLobbyScreen from '../screens/TournamentLobbyScreen';
 import TournamentBracketScreen from '../screens/TournamentBracketScreen';
 import TournamentBattleScreen from '../screens/TournamentBattleScreen';
 import AnimationsDemoScreen from '../screens/AnimationsDemoScreen';
+import LanguageSelectorScreen from '../screens/LanguageSelectorScreen';
 
 // Import types
 import type { RootStackParamList } from '../types';
@@ -316,6 +317,14 @@ export const AppNavigator: React.FC = () => {
             component={AnimationsDemoScreen}
             options={{
               title: 'Animations Demo',
+              headerShown: true,
+            }}
+          />
+          <Stack.Screen
+            name="LanguageSelector"
+            component={LanguageSelectorScreen}
+            options={{
+              title: 'Language',
               headerShown: true,
             }}
           />

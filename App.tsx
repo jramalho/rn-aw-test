@@ -30,6 +30,8 @@ import { OfflineIndicator } from './src/components/OfflineIndicator';
 import { linkingConfig } from './src/config/linkingConfig';
 import { useNotifications } from './src/hooks/useNotifications';
 import { useNetwork } from './src/hooks/useNetwork';
+import './src/i18n'; // Initialize i18n
+import { loadSavedLanguage } from './src/i18n';
 
 import { seedDemoUsers } from './src/utils/authApi';
 
@@ -39,6 +41,9 @@ if (!hasSeededUsers) {
   seedDemoUsers();
   hasSeededUsers = true;
 }
+
+// Load saved language preference
+loadSavedLanguage();
 
 const App: React.FC = () => {
   const systemColorScheme = useColorScheme();

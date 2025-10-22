@@ -259,6 +259,25 @@ const SettingsScreen: React.FC = () => {
 
             <Pressable
               style={styles.settingPressable}
+              onPress={() => navigation.navigate('LanguageSelector')}
+            >
+              <View style={styles.settingContent}>
+                <Text style={[styles.settingTitle, textStyle]}>
+                  🌐 Language
+                </Text>
+                <Text style={[styles.settingDescription, textStyle]}>
+                  Choose your preferred language
+                </Text>
+              </View>
+              <Text style={[styles.actionText, { color: '#007AFF' }]}>
+                Change
+              </Text>
+            </Pressable>
+
+            <View style={styles.separator} />
+
+            <Pressable
+              style={styles.settingPressable}
               onPress={() => navigation.navigate('AnimationsDemo')}
             >
               <View style={styles.settingContent}>
